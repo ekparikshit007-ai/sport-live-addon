@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/generate-image",
+      "destination": "/api/generate-img"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/generate-image",
+      "headers": [
+        { "key": "Cache-Control", "value": "s-maxage=1, stale-while-revalidate=59" }
+      ]
+    }
+  ]
+}
